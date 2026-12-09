@@ -15,6 +15,15 @@ function Timeline({ items }: { items: Job[] }) {
               <li key={p}>{p}</li>
             ))}
           </ul>
+          {j.tech && (
+            <p className="mt-3 flex flex-wrap gap-1.5">
+              {j.tech.map((t) => (
+                <span key={t} className="rounded-full border border-border px-2.5 py-0.5 font-mono text-[11px] text-muted">
+                  {t}
+                </span>
+              ))}
+            </p>
+          )}
         </li>
       ))}
     </ol>

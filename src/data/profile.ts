@@ -1,14 +1,14 @@
 export const profile = {
   name: "Rajat Malhotra",
-  role: "Software Developer",
+  role: "Sr. Software Engineer",
   location: "Waterloo, ON, Canada",
   email: "r24malho@uwaterloo.ca",
   github: "rajat-malhotra",
   tagline:
     "I build clean, user-focused web software, from interfaces to backend services.",
   summary: [
-    "I'm a Computer Science student at the University of Waterloo and a web developer working across front end and back end since 2016.",
-    "I care about clean, elegant interfaces, good user experience, and software that is tested and easy to maintain. I also enjoy leading teams and student communities.",
+    "I'm a Senior Software Engineer who studied Computer Science at the University of Waterloo, building web and mobile software across front end and back end since 2016.",
+    "I care about clean, elegant interfaces, good user experience, and software that is tested and easy to maintain. I also enjoy leading teams and communities.",
   ],
   focus: [
     "Software development",
@@ -33,18 +33,46 @@ export type Job = {
   org: string;
   period: string;
   points: string[];
+  tech?: string[];
 };
 
 export const experience: Job[] = [
   {
+    title: "Software Engineering Intern",
+    org: "Lifion by ADP · New York, United States",
+    period: "Sep 2021 – Dec 2021",
+    points: [
+      "Engineered the Task Framework Dashboard with server-side filtering using Material-UI, Express, TypeScript and Knex.js, increasing the tool's efficiency by 40%.",
+      "Used Node.js hot-shots to send event alerts to the Implementation Service Tool (IST) team via Datadog for system errors encountered by users of Lifion's platform.",
+      "Migrated the Import Control Center client to Apollo Server 3.0.",
+      "Designed and implemented unit tests with Jest.",
+      "Took part in bi-weekly sprint planning and weekly grooming sessions for the IST team, supporting a platform serving over 920,000 ADP clients.",
+    ],
+    tech: ["TypeScript", "Node.js", "React", "Datadog", "Jira", "Jenkins CI/CD", "Kubernetes", "Amazon SQS"],
+  },
+  {
+    title: "Software Engineer",
+    org: "FinVentures Canada Inc · Kitchener, ON",
+    period: "May 2020 – May 2021",
+    points: [
+      "Developed a financial advisor mobile app in Flutter using the MVC design pattern.",
+      "Implemented a multithreaded server for online peer-to-peer coin exchange.",
+      "Collaborated remotely with other teams on UI design and software architecture.",
+      "Researched standards and protocols including ISO 20022 and ISO/IEC 19794, and wrote documentation for prototyped proof-of-concept solutions.",
+      "Designed and ran 15 user interviews to test the hypothesis and the prototype.",
+    ],
+    tech: ["Flutter", "Cybersecurity", "Open banking", "AI/ML", "Payment gateways", "Blockchain / DLT", "Concurrency"],
+  },
+  {
     title: "Software Developer",
-    org: "TD Bank Group (Channels Technology Solutions)",
+    org: "TD · Toronto, ON",
     period: "Jan 2019 – Apr 2019",
     points: [
-      "Built a branch locator web app using TypeScript, Angular and Progressive Web App technology.",
-      "Wrote an Express server to implement push notifications.",
-      "Documented the work on Confluence as a knowledge base for future web applications.",
+      "Engineered a branch locator web app as part of a proof of concept, using TypeScript, Angular and Express.",
+      "Implemented an Express server to fetch data from Google's location API and enable push notifications, improving the app's efficiency by 20%.",
+      "Published the work on Confluence as a knowledge base for future web applications.",
     ],
+    tech: ["TypeScript", "Angular", "Express"],
   },
   {
     title: "Service Desk Analyst & Trainer",
@@ -123,7 +151,7 @@ export const education = [
 ];
 
 export const skills: Record<string, string[]> = {
-  Languages: ["TypeScript", "C++", "C", "Java", "Python", "Racket", "HTML/CSS", "LaTeX"],
-  "Frameworks & tools": ["Angular", "Node.js", "Express", "jQuery", "MySQL", "Git", "GitHub", "GitLab", "Linux"],
+  Languages: ["TypeScript", "C++", "C", "Java", "Python", "Racket", "Dart", "HTML/CSS", "LaTeX"],
+  "Frameworks & tools": ["React", "Angular", "Node.js", "Express", "Flutter", "Apollo/GraphQL", "Knex.js", "Jest", "MySQL", "Kubernetes", "Datadog", "Jenkins", "Git", "GitHub", "GitLab", "Linux"],
   Soft: ["Leadership", "Creativity", "Management", "Branding", "Marketing"],
 };

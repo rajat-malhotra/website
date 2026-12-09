@@ -18,7 +18,7 @@ const MAX_CHARS = 600;
 async function buildInstructions() {
   const repos = await getRepos(20);
   const jobs = [...experience, ...leadership]
-    .map((j) => `- ${j.title}, ${j.org} (${j.period}): ${j.points.join(" ")}`)
+    .map((j) => `- ${j.title}, ${j.org} (${j.period}): ${j.points.join(" ")}${j.tech ? ` Tech: ${j.tech.join(", ")}.` : ""}`)
     .join("\n");
   const edu = education.map((e) => `- ${e.title}, ${e.org} (${e.period}). ${e.note}`).join("\n");
   const skill = Object.entries(skills)
