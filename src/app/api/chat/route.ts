@@ -5,7 +5,7 @@ import {
   toUIMessageStream,
   type UIMessage,
 } from "ai";
-import { education, experience, leadership, profile, skills } from "@/data/profile";
+import { education, experience, profile, skills } from "@/data/profile";
 import { getRepos } from "@/lib/github";
 import { getModel, isConfigured } from "@/lib/model";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
@@ -17,7 +17,7 @@ const MAX_CHARS = 600;
 
 async function buildInstructions() {
   const repos = await getRepos(20);
-  const jobs = [...experience, ...leadership]
+  const jobs = experience
     .map((j) => `- ${j.title}, ${j.org} (${j.period}): ${j.points.join(" ")}${j.tech ? ` Tech: ${j.tech.join(", ")}.` : ""}`)
     .join("\n");
   const edu = education.map((e) => `- ${e.title}, ${e.org} (${e.period}). ${e.note}`).join("\n");
@@ -46,7 +46,7 @@ About: ${profile.summary.join(" ")}
 Location: ${profile.location}
 GitHub: https://github.com/${profile.github}
 
-Experience and leadership:
+Experience:
 ${jobs}
 
 Education:

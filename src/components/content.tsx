@@ -1,5 +1,5 @@
 import { Section } from "./section";
-import { education, experience, leadership, profile, skills, type Job } from "@/data/profile";
+import { education, experience, profile, skills, type Job } from "@/data/profile";
 
 function Timeline({ items }: { items: Job[] }) {
   return (
@@ -62,10 +62,6 @@ export function Experience() {
           <Timeline items={experience} />
         </div>
         <div className="space-y-14">
-          <div>
-            <h3 className="mb-6 text-xl font-semibold">Leadership</h3>
-            <Timeline items={leadership} />
-          </div>
           <div>
             <h3 className="mb-6 text-xl font-semibold">Education</h3>
             <Timeline items={education.map((e) => ({ ...e, points: [e.note] }))} />

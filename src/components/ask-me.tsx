@@ -9,7 +9,7 @@ const suggestions = [
   "What has Rajat worked on professionally?",
   "Which projects should I look at first?",
   "What are his strongest technical skills?",
-  "Tell me about his leadership experience.",
+  "Tell me about his volunteer leadership at Waterloo.",
 ];
 
 export function AskMe() {

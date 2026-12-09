@@ -104,25 +104,12 @@ export const experience: Job[] = [
   },
 ];
 
-export const leadership: Job[] = [
-  {
-    title: "President",
-    org: "Mathematics Society, University of Waterloo",
-    period: "Sep 2019 – Oct 2019",
-    points: [
-      "Coordinated 25+ directors and 50+ volunteers across finance, operations, internal and academic teams.",
-      "Co-wrote a Memorandum of Understanding with the Math Endowment Fund and ran council and by-elections.",
-      "Previously Vice President of the Computer Science Club, where event attendance grew by 60%+ across 10 events in a term.",
-    ],
-  },
-];
-
 export const education = [
   {
     title: "Bachelor of Computer Science (Honours)",
     org: "University of Waterloo, Canada",
     period: "2016 – Dec 2021",
-    note: "Presidential Scholarship recipient. Finalist, UW ProdCon 2019.",
+    note: "Presidential Scholarship recipient. Finalist, UW ProdCon 2019. Volunteer leadership: President of the Mathematics Society (coordinated 25+ directors and 50+ volunteers) and Vice President of the Computer Science Club (grew event attendance 60%+).",
   },
 ];
 
