@@ -108,7 +108,7 @@ export const education = [
   {
     title: "Bachelor of Computer Science (Honours)",
     org: "University of Waterloo, Canada",
-    period: "2016 – Dec 2021",
+    period: "2021",
     note: "Presidential Scholarship recipient. Finalist, UW ProdCon 2019. Volunteer leadership: President of the Mathematics Society (coordinated 25+ directors and 50+ volunteers) and Vice President of the Computer Science Club (grew event attendance 60%+).",
   },
 ];
