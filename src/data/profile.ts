@@ -25,7 +25,7 @@ export const profile = {
     { label: "Twitter", href: "https://twitter.com/malhotrarajat36" },
     { label: "Instagram", href: "https://www.instagram.com/rjmalhotra23" },
   ],
-  cv: "/Two_column_CV.pdf",
+  cv: "/Rajat_Malhotra_Resume.pdf",
 };
 
 export type Job = {
