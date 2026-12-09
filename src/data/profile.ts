@@ -139,7 +139,7 @@ export const education = [
   {
     title: "Bachelor of Computer Science (Honours)",
     org: "University of Waterloo, Canada",
-    period: "2016 – present",
+    period: "2016 – Dec 2021",
     note: "Presidential Scholarship recipient. Finalist, UW ProdCon 2019.",
   },
   {
