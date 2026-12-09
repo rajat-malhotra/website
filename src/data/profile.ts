@@ -102,34 +102,6 @@ export const experience: Job[] = [
     ],
     tech: ["TypeScript", "Angular", "Express"],
   },
-  {
-    title: "Service Desk Analyst & Trainer",
-    org: "Toronto Transit Commission (TTC)",
-    period: "May 2017 – Dec 2017",
-    points: [
-      "Trained new hires (contractors and interns) and gave first and second level technical support to all employees.",
-      "Supported SAP, SharePoint and mainframe issues across the commission.",
-      "Planned a bring-your-kids-to-work day session on the evolution of computer science for 25+ students.",
-    ],
-  },
-  {
-    title: "IT Service Desk Assistant",
-    org: "Regional Municipality of York",
-    period: "Sep 2016 – Dec 2016",
-    points: [
-      "Provided technical support to on-call clients across York Region.",
-      "Recognized by my supervisor for commitment to work while supporting UCCX agents.",
-    ],
-  },
-  {
-    title: "Teaching Assistant",
-    org: "St. John Academy, New Delhi",
-    period: "Mar 2009 – Dec 2013",
-    points: [
-      "Held office hours for Grade 8 and 9 Computer Science students.",
-      "Handled software and OS installation and technical troubleshooting.",
-    ],
-  },
 ];
 
 export const leadership: Job[] = [
