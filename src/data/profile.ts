@@ -1,7 +1,7 @@
 export const profile = {
   name: "Rajat Malhotra",
   role: "Sr. Software Engineer",
-  location: "Waterloo, ON, Canada",
+  location: "Toronto, ON, Canada",
   email: "r24malho@uwaterloo.ca",
   github: "rajat-malhotra",
   tagline:
@@ -111,26 +111,8 @@ export const leadership: Job[] = [
     period: "Sep 2019 – Oct 2019",
     points: [
       "Coordinated 25+ directors and 50+ volunteers across finance, operations, internal and academic teams.",
-      "Represented student voice at the Admission and Recruitment committee on enrolment and gender diversity in computer science and math.",
       "Co-wrote a Memorandum of Understanding with the Math Endowment Fund and ran council and by-elections.",
-    ],
-  },
-  {
-    title: "Vice President",
-    org: "Computer Science Club, University of Waterloo",
-    period: "May 2019 – Sep 2019",
-    points: [
-      "Organized 10 social and academic events in one term.",
-      "Increased event attendance and engagement by more than 60% versus previous terms.",
-    ],
-  },
-  {
-    title: "Computer Science Representative",
-    org: "Mathematics Student Council",
-    period: "May 2019 – Sep 2019",
-    points: [
-      "Won the campaign for the computer science constituency and co-wrote the Spring 2019 budget and 4+ policies.",
-      "Held bi-weekly office hours for constituents.",
+      "Previously Vice President of the Computer Science Club, where event attendance grew by 60%+ across 10 events in a term.",
     ],
   },
 ];
@@ -141,12 +123,6 @@ export const education = [
     org: "University of Waterloo, Canada",
     period: "2016 – Dec 2021",
     note: "Presidential Scholarship recipient. Finalist, UW ProdCon 2019.",
-  },
-  {
-    title: "Senior Secondary School",
-    org: "Mayo International, New Delhi, India",
-    period: "2013 – 2015",
-    note: "Full ride scholarship recipient.",
   },
 ];
 
