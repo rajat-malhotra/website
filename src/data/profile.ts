@@ -5,9 +5,9 @@ export const profile = {
   email: "r24malho@uwaterloo.ca",
   github: "rajat-malhotra",
   tagline:
-    "I build clean, user-focused web software, from interfaces to backend services.",
+    "I build data platforms, cloud infrastructure and user-focused software, from backend services to interfaces.",
   summary: [
-    "I'm a Senior Software Engineer who studied Computer Science at the University of Waterloo, building web and mobile software across front end and back end since 2016.",
+    "I'm a Senior Software Engineer who studied Computer Science at the University of Waterloo. I build data platforms, cloud infrastructure and web and mobile software, from interfaces to backend services.",
     "I care about clean, elegant interfaces, good user experience, and software that is tested and easy to maintain. I also enjoy leading teams and communities.",
   ],
   focus: [
@@ -37,6 +37,22 @@ export type Job = {
 };
 
 export const experience: Job[] = [
+  {
+    title: "Sr. Software Engineer",
+    org: "Sun Life · Data Platform Engineering",
+    period: "Aug 2022 – Present",
+    points: [
+      "First engineer on a new managed Snowflake team. Helped build its platform from scratch into a multi-environment GitOps setup (Terraform modules, Jenkins CD pipelines, least-privilege IAM, isolated per-workspace state, private connectivity in production) that serves 10+ internal teams through PR-driven self-service.",
+      "Built a declarative, YAML-driven batch ingestion framework that loads data from S3 into Snowflake-managed Iceberg tables, and delivered a Kafka-to-Snowflake Iceberg streaming pattern with the mainframe modernization teams.",
+      "Designed a deny-by-default framework for governed Cortex AI access, with opt-in capability flags, an approved model catalog, and self-service intake and admin Streamlit apps with approval queues and audit trails.",
+      "Led the automation of onboarding for a data mesh platform on AWS: a pipeline that deploys CloudFormation templates and Lambda functions in sequence, and a self-serve Service Catalog product for S3 bucket lifecycle and policy management.",
+      "Introduced tag-expression-based data access and sharing to the data mesh, which became an organization-wide standard and cut the effort of adding new tags.",
+      "Ran a proof of concept connecting Snowflake and AWS Glue catalogs with bidirectional tag-based access control, and advised on architecture for bringing Snowflake into the mesh.",
+      "Earlier work: a local Kafka proof of concept with a data flow pipeline, and a reusable Jenkins CI pipeline for deploying AWS Glue jobs.",
+      "Mentored co-op students and new engineers through pairing, code reviews and walkthroughs. Improved team velocity with Docusaurus documentation, reusable onboarding tasks and a pull request review bot.",
+    ],
+    tech: ["AWS", "Terraform", "Snowflake", "Apache Iceberg", "Kafka", "Jenkins", "Kubernetes", "CloudFormation", "Lambda", "Glue", "Streamlit"],
+  },
   {
     title: "Software Engineering Intern",
     org: "Lifion by ADP · New York, United States",
@@ -152,6 +168,6 @@ export const education = [
 
 export const skills: Record<string, string[]> = {
   Languages: ["TypeScript", "C++", "C", "Java", "Python", "Racket", "Dart", "HTML/CSS", "LaTeX"],
-  "Frameworks & tools": ["React", "Angular", "Node.js", "Express", "Flutter", "Apollo/GraphQL", "Knex.js", "Jest", "MySQL", "Kubernetes", "Datadog", "Jenkins", "Git", "GitHub", "GitLab", "Linux"],
+  "Frameworks & tools": ["React", "Angular", "Node.js", "Express", "Flutter", "Apollo/GraphQL", "Knex.js", "Jest", "Terraform", "Snowflake", "Kafka", "Iceberg", "AWS", "MySQL", "Docker", "Kubernetes", "Datadog", "Jenkins", "Git", "GitHub", "GitLab", "Linux"],
   Soft: ["Leadership", "Creativity", "Management", "Branding", "Marketing"],
 };
