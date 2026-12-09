@@ -1,0 +1,129 @@
+export const profile = {
+  name: "Rajat Malhotra",
+  role: "Software Developer",
+  location: "Waterloo, ON, Canada",
+  email: "r24malho@uwaterloo.ca",
+  github: "rajat-malhotra",
+  tagline:
+    "I build clean, user-focused web software, from interfaces to backend services.",
+  summary: [
+    "I'm a Computer Science student at the University of Waterloo and a web developer working across front end and back end since 2016.",
+    "I care about clean, elegant interfaces, good user experience, and software that is tested and easy to maintain. I also enjoy leading teams and student communities.",
+  ],
+  focus: [
+    "Software development",
+    "User experience & interface design",
+    "Product management",
+    "Debugging & testing",
+  ],
+  socials: [
+    { label: "GitHub", href: "https://github.com/rajat-malhotra" },
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/rajat-malhotra-391007122",
+    },
+    { label: "Twitter", href: "https://twitter.com/malhotrarajat36" },
+    { label: "Instagram", href: "https://www.instagram.com/rjmalhotra23" },
+  ],
+  cv: "/Two_column_CV.pdf",
+};
+
+export type Job = {
+  title: string;
+  org: string;
+  period: string;
+  points: string[];
+};
+
+export const experience: Job[] = [
+  {
+    title: "Software Developer",
+    org: "TD Bank Group (Channels Technology Solutions)",
+    period: "Jan 2019 – Apr 2019",
+    points: [
+      "Built a branch locator web app using TypeScript, Angular and Progressive Web App technology.",
+      "Wrote an Express server to implement push notifications.",
+      "Documented the work on Confluence as a knowledge base for future web applications.",
+    ],
+  },
+  {
+    title: "Service Desk Analyst & Trainer",
+    org: "Toronto Transit Commission (TTC)",
+    period: "May 2017 – Dec 2017",
+    points: [
+      "Trained new hires (contractors and interns) and gave first and second level technical support to all employees.",
+      "Supported SAP, SharePoint and mainframe issues across the commission.",
+      "Planned a bring-your-kids-to-work day session on the evolution of computer science for 25+ students.",
+    ],
+  },
+  {
+    title: "IT Service Desk Assistant",
+    org: "Regional Municipality of York",
+    period: "Sep 2016 – Dec 2016",
+    points: [
+      "Provided technical support to on-call clients across York Region.",
+      "Recognized by my supervisor for commitment to work while supporting UCCX agents.",
+    ],
+  },
+  {
+    title: "Teaching Assistant",
+    org: "St. John Academy, New Delhi",
+    period: "Mar 2009 – Dec 2013",
+    points: [
+      "Held office hours for Grade 8 and 9 Computer Science students.",
+      "Handled software and OS installation and technical troubleshooting.",
+    ],
+  },
+];
+
+export const leadership: Job[] = [
+  {
+    title: "President",
+    org: "Mathematics Society, University of Waterloo",
+    period: "Sep 2019 – Oct 2019",
+    points: [
+      "Coordinated 25+ directors and 50+ volunteers across finance, operations, internal and academic teams.",
+      "Represented student voice at the Admission and Recruitment committee on enrolment and gender diversity in computer science and math.",
+      "Co-wrote a Memorandum of Understanding with the Math Endowment Fund and ran council and by-elections.",
+    ],
+  },
+  {
+    title: "Vice President",
+    org: "Computer Science Club, University of Waterloo",
+    period: "May 2019 – Sep 2019",
+    points: [
+      "Organized 10 social and academic events in one term.",
+      "Increased event attendance and engagement by more than 60% versus previous terms.",
+    ],
+  },
+  {
+    title: "Computer Science Representative",
+    org: "Mathematics Student Council",
+    period: "May 2019 – Sep 2019",
+    points: [
+      "Won the campaign for the computer science constituency and co-wrote the Spring 2019 budget and 4+ policies.",
+      "Held bi-weekly office hours for constituents.",
+    ],
+  },
+];
+
+export const education = [
+  {
+    title: "Bachelor of Computer Science (Honours)",
+    org: "University of Waterloo, Canada",
+    period: "2016 – present",
+    note: "Presidential Scholarship recipient. Finalist, UW ProdCon 2019.",
+  },
+  {
+    title: "Senior Secondary School",
+    org: "Mayo International, New Delhi, India",
+    period: "2013 – 2015",
+    note: "Full ride scholarship recipient.",
+  },
+];
+
+export const skills: Record<string, string[]> = {
+  Languages: ["TypeScript", "C++", "C", "Java", "Python", "Racket", "HTML/CSS", "LaTeX"],
+  "Frameworks & tools": ["Angular", "Node.js", "Express", "jQuery", "MySQL", "Git", "GitHub", "GitLab", "Linux"],
+  Soft: ["Leadership", "Creativity", "Management", "Branding", "Marketing"],
+};
