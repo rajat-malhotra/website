@@ -56,6 +56,7 @@ export const experience: Job[] = [
     org: "Sun Life",
     period: "Aug 2022 – Dec 2024",
     points: [
+      "Designed and implemented a data mesh framework on AWS with Terraform and Lambda, using a lightweight serverless API framework to onboard workload accounts to the mesh and to create the policies that govern the central account and enable secure data sharing between producers and consumers.",
       "Built an automated onboarding pipeline that deploys CloudFormation templates and Lambda functions in sequence. It onboarded 600+ internal clients to a data mesh platform on AWS and became the foundation for the team's operations.",
       "Led the design of a self-serve Service Catalog product for S3 bucket lifecycle and policy management, adopted across the company.",
       "Led a migration from pipeline trusted roles to security roles, significantly improving turnaround time for onboarding new data producer and consumer accounts.",
@@ -63,7 +64,7 @@ export const experience: Job[] = [
       "Built a local Kafka proof of concept with a data flow pipeline, and a reusable Jenkins CI pipeline for deploying AWS Glue jobs.",
       "Mentored two co-op students, introduced changelog-based release tracking across repositories, and wrote support guides and design documentation for the team.",
     ],
-    tech: ["AWS", "CloudFormation", "Lambda", "Glue", "S3", "Kafka", "Jenkins", "Kubernetes"],
+    tech: ["AWS", "CloudFormation", "Terraform", "Lambda", "Glue", "S3", "Kafka", "Jenkins", "Kubernetes"],
   },
   {
     title: "Software Engineering Intern",
