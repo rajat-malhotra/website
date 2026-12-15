@@ -38,6 +38,7 @@ export async function POST(req: Request) {
   });
 
   if (!res.ok) {
+    console.error("Resend error", res.status, await res.text());
     return Response.json({ error: "Couldn't send your message. Please email me directly." }, { status: 502 });
   }
   return Response.json({ ok: true });
