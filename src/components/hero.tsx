@@ -38,8 +38,7 @@ export function Hero() {
             width={640}
             height={640}
             priority
-            style={{ transformOrigin: "59% 61%" }}
-            className="h-full w-full scale-[2.6] object-cover"
+            className="h-full w-full object-cover"
           />
         </div>
       </div>
